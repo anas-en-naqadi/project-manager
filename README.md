@@ -29,20 +29,20 @@ This is a project management web application built with Laravel and React. It pr
 ## Screenshots
 
 ### Login Page
-![Login Page](https://github.com/anas-en-naqadi/Project_Manager/blob/main/screenshots/login.PNG)
+![Login Page](https://github.com/anas-en-naqadi/project-manager/blob/main/screenshots/login.PNG)
 
 
 ### Dashboard
-![Dashboard](https://github.com/anas-en-naqadi/Project_Manager/blob/main/screenshots/dashbord.PNG)
+![Dashboard](https://github.com/anas-en-naqadi/project-manager/blob/main/screenshots/dashbord.PNG)
 
 ### Employees List
-![Employees List](https://github.com/anas-en-naqadi/Project_Manager/blob/main/screenshots/employees.PNG)
+![Employees List](https://github.com/anas-en-naqadi/project-manager/blob/main/screenshots/employees.PNG)
 
 ### Profile Page
-![Profile Page](https://github.com/anas-en-naqadi/Project_Manager/blob/main/screenshots/profile.PNG)
+![Profile Page](https://github.com/anas-en-naqadi/project-manager/blob/main/screenshots/profile.PNG)
 
 ## Installation
 
 1. Clone the repository
    ```bash
-   git clone https://github.com/anas-en-naqadi/Project_Manager.git
+   git clone https://github.com/anas-en-naqadi/project-manager.git
